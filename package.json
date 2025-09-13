@@ -1,0 +1,26 @@
+{
+  "name": "bsn-elfproef-js",
+  "version": "0.1.0",
+  "description": "Check a Dutch citizen service number (BSN) with the elfproef. Offline, dependency free, with notes on what it cannot tell you.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "bsn": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "bsn",
+    "netherlands",
+    "id-verification",
+    "kyc",
+    "elfproef",
+    "validation",
+    "checksum"
+  ],
+  "license": "MIT"
+}
